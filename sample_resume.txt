@@ -1,0 +1,12 @@
+Alex Khan — Machine Learning Engineer
+Summary: Python developer focused on machine learning and data analysis.
+Built classification and regression models with scikit-learn, pandas and
+numpy; cleaned messy datasets with SQL and pandas; shipped a Flask REST
+API serving model predictions. Comfortable with git, Docker, unit
+testing and Linux. Projects: spam classifier (Naive Bayes), house price
+prediction (linear regression), sentiment analysis with NLP, and an ATS
+resume checker. Strong communication; presented results to non-technical
+stakeholders with data visualization dashboards.
+Skills: Python, SQL, machine learning, scikit-learn, pandas, numpy,
+Flask, REST API, git, Docker, NLP, data analysis, data visualization,
+statistics, unit testing, Linux, communication.

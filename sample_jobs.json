@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Machine Learning Engineer",
+    "company": "DataWorks",
+    "description": "Build machine learning models in Python with scikit-learn, pandas and numpy. Clean data with SQL, run experiments, and serve predictions through a Flask REST API. Docker and git required; statistics and data analysis skills essential. TensorFlow or PyTorch experience is a plus."
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Insight Labs",
+    "description": "Analyse business data with SQL, Excel and Python. Build dashboards in Power BI or Tableau, apply statistics, and present data visualization findings to stakeholders. Communication skills matter as much as technical ones."
+  },
+  {
+    "title": "Backend Python Developer",
+    "company": "CloudNine",
+    "description": "Design REST APIs with Django or Flask and PostgreSQL. Write unit testing suites with pytest, ship with Docker and CI/CD on AWS, and keep services healthy on Linux. Redis and Kubernetes experience welcome."
+  },
+  {
+    "title": "Frontend Developer",
+    "company": "PixelStudio",
+    "description": "Build responsive interfaces with React, TypeScript, HTML and CSS. Turn Figma designs into components, consume REST APIs, and care about SEO and accessibility."
+  },
+  {
+    "title": "DevOps Engineer",
+    "company": "InfraCore",
+    "description": "Own CI/CD pipelines, Kubernetes clusters and Docker images across AWS and Azure. Automate Linux infrastructure, monitor services, and support agile teams shipping daily."
+  }
+]
